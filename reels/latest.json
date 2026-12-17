@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-17T09:10:04-05:00",
+  "updated": "2026-12-17T16:48:36-05:00",
   "reels": [
+    {
+      "id": "2026-12-17-deep-dive",
+      "slot": "deep-dive",
+      "title": "Deep Dive \u2014 Thursday, December 17",
+      "summary": "Today's catches: weather, tonight's events, and deals.",
+      "publishedAt": "2026-12-17T16:45:00-05:00",
+      "expiresAt": "2026-12-18T16:30:00-05:00",
+      "durationSec": 77,
+      "webFile": "2026-12-17-deep-dive.mp4",
+      "guideFile": "2026-12-17-deep-dive-guide.mp4",
+      "poster": "2026-12-17-deep-dive.jpg",
+      "captions": "2026-12-17-deep-dive.vtt",
+      "script": "2026-12-17-deep-dive.txt",
+      "guideSafe": true,
+      "mentions": [
+        "Brewery and the Beast",
+        "Wisp Resort",
+        "Dutch's at Silver Tree",
+        "The Mountain Grape Tavern",
+        "The Casselman Inn",
+        "Caddyshack Bar & Grill",
+        "Tomanetti's Pizzeria and Italian Eatery",
+        "3rd Street Diner",
+        "Pine Lodge Steakhouse",
+        "Trout's House Seafood",
+        "The Green Room Lounge",
+        "MoonShadow Cafe",
+        "High Ground Brewing",
+        "The Black Bear Tavern & Restaurant",
+        "Screech Owl Brewing",
+        "Deep Creek Pottery"
+      ]
+    },
     {
       "id": "2026-12-17-skinny-dip",
       "slot": "skinny-dip",
