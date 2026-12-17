@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:31:57+00:00",
+  "updated": "2026-12-16T20:20:16-05:00",
   "reels": [
     {
       "id": "2026-12-16-deep-dive",
@@ -16,17 +16,17 @@
       "script": "2026-12-16-deep-dive.txt",
       "guideSafe": true,
       "mentions": [
-        "UNO Pizzeria & Grill",
+        "Deep Creek UNO",
         "Garrett 8 Cinemas",
-        "Black Bear Tavern and Restaurant",
-        "Moonshadow Cafe",
+        "The Black Bear Tavern & Restaurant",
+        "MoonShadow Cafe",
         "Pine Lodge Steakhouse",
         "Brewery and the Beast",
         "Arrowhead Market",
         "Friendsville Public House",
         "The Casselman Inn",
-        "Tomanetti's Pizza",
-        "Mountain Grape Tavern"
+        "Tomanetti's Pizzeria and Italian Eatery",
+        "The Mountain Grape Tavern"
       ]
     }
   ]
