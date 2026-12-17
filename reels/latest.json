@@ -1,4 +1,33 @@
 {
-  "updated": null,
-  "reels": []
+  "updated": "2026-12-17T00:31:57+00:00",
+  "reels": [
+    {
+      "id": "2026-12-16-deep-dive",
+      "slot": "deep-dive",
+      "title": "Deep Dive \u2014 Wednesday, December 16",
+      "summary": "Today's catches: weather, tonight's events, and deals.",
+      "publishedAt": "2026-12-16T16:40:00-05:00",
+      "expiresAt": "2026-12-17T16:30:00-05:00",
+      "durationSec": 83,
+      "webFile": "2026-12-16-deep-dive.mp4",
+      "guideFile": "2026-12-16-deep-dive-guide.mp4",
+      "poster": "2026-12-16-deep-dive.jpg",
+      "captions": "2026-12-16-deep-dive.vtt",
+      "script": "2026-12-16-deep-dive.txt",
+      "guideSafe": true,
+      "mentions": [
+        "UNO Pizzeria & Grill",
+        "Garrett 8 Cinemas",
+        "Black Bear Tavern and Restaurant",
+        "Moonshadow Cafe",
+        "Pine Lodge Steakhouse",
+        "Brewery and the Beast",
+        "Arrowhead Market",
+        "Friendsville Public House",
+        "The Casselman Inn",
+        "Tomanetti's Pizza",
+        "Mountain Grape Tavern"
+      ]
+    }
+  ]
 }
