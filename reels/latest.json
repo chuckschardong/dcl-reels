@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-18T09:17:11-05:00",
+  "updated": "2026-12-18T17:02:36-05:00",
   "reels": [
+    {
+      "id": "2026-12-18-deep-dive",
+      "slot": "deep-dive",
+      "title": "Deep Dive \u2014 Friday, December 18",
+      "summary": "Today's catches: weather, tonight's events, and deals.",
+      "publishedAt": "2026-12-18T16:46:00-05:00",
+      "expiresAt": "2026-12-19T16:30:00-05:00",
+      "durationSec": 79,
+      "webFile": "2026-12-18-deep-dive.mp4",
+      "guideFile": "2026-12-18-deep-dive-guide.mp4",
+      "poster": "2026-12-18-deep-dive.jpg",
+      "captions": "2026-12-18-deep-dive.vtt",
+      "script": "2026-12-18-deep-dive.txt",
+      "guideSafe": true,
+      "mentions": [
+        "Hellbender Burritos",
+        "Arrowhead Market",
+        "Harvest House",
+        "MoonShadow Cafe",
+        "The Casselman Inn",
+        "3rd Street Diner",
+        "Tomanetti's Pizzeria and Italian Eatery",
+        "Deep Creek UNO",
+        "Pine Lodge Steakhouse",
+        "Trout's House Seafood",
+        "The Green Room Lounge",
+        "The Black Bear Tavern & Restaurant",
+        "Honi Honi Bar",
+        "The Purple Fiddle"
+      ]
+    },
     {
       "id": "2026-12-18-skinny-dip",
       "slot": "skinny-dip",
@@ -85,34 +116,6 @@
         "The Casselman Inn",
         "Tomanetti's Pizzeria and Italian Eatery",
         "Caddyshack Bar & Grill"
-      ]
-    },
-    {
-      "id": "2026-12-16-deep-dive",
-      "slot": "deep-dive",
-      "title": "Deep Dive \u2014 Wednesday, December 16",
-      "summary": "Today's catches: weather, tonight's events, and deals.",
-      "publishedAt": "2026-12-16T16:40:00-05:00",
-      "expiresAt": "2026-12-17T16:30:00-05:00",
-      "durationSec": 83,
-      "webFile": "2026-12-16-deep-dive.mp4",
-      "guideFile": "2026-12-16-deep-dive-guide.mp4",
-      "poster": "2026-12-16-deep-dive.jpg",
-      "captions": "2026-12-16-deep-dive.vtt",
-      "script": "2026-12-16-deep-dive.txt",
-      "guideSafe": true,
-      "mentions": [
-        "Deep Creek UNO",
-        "Garrett 8 Cinemas",
-        "The Black Bear Tavern & Restaurant",
-        "MoonShadow Cafe",
-        "Pine Lodge Steakhouse",
-        "Brewery and the Beast",
-        "Arrowhead Market",
-        "Friendsville Public House",
-        "The Casselman Inn",
-        "Tomanetti's Pizzeria and Italian Eatery",
-        "The Mountain Grape Tavern"
       ]
     }
   ]
