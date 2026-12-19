@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-18T17:02:36-05:00",
+  "updated": "2026-12-19T09:08:42-05:00",
   "reels": [
+    {
+      "id": "2026-12-19-skinny-dip",
+      "slot": "skinny-dip",
+      "title": "Quick Skinny Dip \u2014 Saturday, December 19",
+      "summary": "Today's catches: weather, tonight's events, and deals.",
+      "publishedAt": "2026-12-19T09:00:00-05:00",
+      "expiresAt": "2026-12-20T09:00:00-05:00",
+      "durationSec": 56,
+      "webFile": "2026-12-19-skinny-dip.mp4",
+      "guideFile": "2026-12-19-skinny-dip-guide.mp4",
+      "poster": "2026-12-19-skinny-dip.jpg",
+      "captions": "2026-12-19-skinny-dip.vtt",
+      "script": "2026-12-19-skinny-dip.txt",
+      "guideSafe": true,
+      "mentions": [
+        "The Green Room Lounge",
+        "High Ground Brewing",
+        "Honi Honi Bar",
+        "El Canelo Mexican Restaurant",
+        "Caddyshack Bar & Grill",
+        "Screech Owl Brewing",
+        "The Mountain Grape Tavern",
+        "Friendsville Public House",
+        "Tomanetti's Pizzeria and Italian Eatery"
+      ]
+    },
     {
       "id": "2026-12-18-deep-dive",
       "slot": "deep-dive",
@@ -89,33 +115,6 @@
         "The Black Bear Tavern & Restaurant",
         "Screech Owl Brewing",
         "Deep Creek Pottery"
-      ]
-    },
-    {
-      "id": "2026-12-17-skinny-dip",
-      "slot": "skinny-dip",
-      "title": "Quick Skinny Dip \u2014 Thursday, December 17",
-      "summary": "Today's catches: weather, tonight's events, and deals.",
-      "publishedAt": "2026-12-17T09:00:00-05:00",
-      "expiresAt": "2026-12-18T09:00:00-05:00",
-      "durationSec": 55,
-      "webFile": "2026-12-17-skinny-dip.mp4",
-      "guideFile": "2026-12-17-skinny-dip-guide.mp4",
-      "poster": "2026-12-17-skinny-dip.jpg",
-      "captions": "2026-12-17-skinny-dip.vtt",
-      "script": "2026-12-17-skinny-dip.txt",
-      "guideSafe": true,
-      "mentions": [
-        "Wisp Resort",
-        "The Green Room Lounge",
-        "MoonShadow Cafe",
-        "High Ground Brewing",
-        "Brewery and the Beast",
-        "Dutch's at Silver Tree",
-        "The Mountain Grape Tavern",
-        "The Casselman Inn",
-        "Tomanetti's Pizzeria and Italian Eatery",
-        "Caddyshack Bar & Grill"
       ]
     }
   ]
