@@ -1,0 +1,25 @@
+name: Weekly history wipe (keeps the repo small)
+# Replaces all history with one commit holding the current files.
+# Runs Monday 03:17 Eastern, well clear of the 9:00 AM and 4:30 PM posts.
+on:
+  schedule: [{ cron: '17 8 * * 1' }]
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: reels, cancel-in-progress: false }
+jobs:
+  wipe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Squash to a single commit
+        run: |
+          set -e
+          OLD=$(git rev-parse HEAD)
+          git config user.name "dcl-reels bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan fresh
+          git add -A
+          git commit -qm "Weekly reset $(date -u +%F): current reels only"
+          # Lease on the commit we started from: if a reel was pushed meanwhile, this fails and nothing is lost.
+          git push --force-with-lease=main:$OLD origin fresh:main
