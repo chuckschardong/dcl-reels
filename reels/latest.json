@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-21T09:08:26-05:00",
+  "updated": "2026-12-21T16:45:19-05:00",
   "reels": [
+    {
+      "id": "2026-12-21-deep-dive",
+      "slot": "deep-dive",
+      "title": "Deep Dive \u2014 Monday, December 21",
+      "summary": "Today's catches: weather, tonight's events, and deals.",
+      "publishedAt": "2026-12-21T16:37:00-05:00",
+      "expiresAt": "2026-12-22T16:30:00-05:00",
+      "durationSec": 72,
+      "webFile": "2026-12-21-deep-dive.mp4",
+      "guideFile": "2026-12-21-deep-dive-guide.mp4",
+      "poster": "2026-12-21-deep-dive.jpg",
+      "captions": "2026-12-21-deep-dive.vtt",
+      "script": "2026-12-21-deep-dive.txt",
+      "guideSafe": true,
+      "mentions": [
+        "Schoolhouse Earth",
+        "El Canelo Mexican Restaurant",
+        "The Black Bear Tavern & Restaurant",
+        "Brewery and the Beast",
+        "Pawn Run Bar + Kitchen",
+        "The Casselman Inn",
+        "Penn Alps Restaurant & Craft",
+        "Lake&Lure Country Store",
+        "The Highland Thrift Shop",
+        "High Mountain Sports",
+        "Stumptown Ales",
+        "Ruth Enlow Library",
+        "Garrett 8 Cinemas"
+      ]
+    },
     {
       "id": "2026-12-21-skinny-dip",
       "slot": "skinny-dip",
@@ -78,41 +108,6 @@
         "Friendsville Public House",
         "Caddyshack Bar & Grill",
         "Rolling Racks BBQ"
-      ]
-    },
-    {
-      "id": "2026-12-19-deep-dive",
-      "slot": "deep-dive",
-      "title": "Deep Dive \u2014 Saturday, December 19",
-      "summary": "Today's catches: weather, tonight's events, and deals.",
-      "publishedAt": "2026-12-19T16:38:00-05:00",
-      "expiresAt": "2026-12-20T16:30:00-05:00",
-      "durationSec": 79,
-      "webFile": "2026-12-19-deep-dive.mp4",
-      "guideFile": "2026-12-19-deep-dive-guide.mp4",
-      "poster": "2026-12-19-deep-dive.jpg",
-      "captions": "2026-12-19-deep-dive.vtt",
-      "script": "2026-12-19-deep-dive.txt",
-      "guideSafe": true,
-      "mentions": [
-        "Screech Owl Brewing",
-        "El Canelo Mexican Restaurant",
-        "Brewery and the Beast Social House",
-        "The Mountain Grape Tavern",
-        "The Casselman Inn",
-        "Tomanetti's Pizzeria and Italian Eatery",
-        "Friendsville Public House",
-        "Pine Lodge Steakhouse",
-        "Deep Creek UNO",
-        "Trout's House Seafood",
-        "The Green Room Lounge",
-        "High Ground Brewing",
-        "The Black Bear Tavern & Restaurant",
-        "Honi Honi Bar",
-        "Wisp Resort",
-        "New Germany State Park",
-        "The Rowdy Rooster Bar & Grille",
-        "1812 Brewery"
       ]
     }
   ]
