@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-22T09:12:17-05:00",
+  "updated": "2026-12-22T16:45:53-05:00",
   "reels": [
+    {
+      "id": "2026-12-22-deep-dive",
+      "slot": "deep-dive",
+      "title": "Deep Dive \u2014 Tuesday, December 22",
+      "summary": "Today's catches: weather, tonight's events, and deals.",
+      "publishedAt": "2026-12-22T16:40:00-05:00",
+      "expiresAt": "2026-12-23T16:30:00-05:00",
+      "durationSec": 83,
+      "webFile": "2026-12-22-deep-dive.mp4",
+      "guideFile": "2026-12-22-deep-dive-guide.mp4",
+      "poster": "2026-12-22-deep-dive.jpg",
+      "captions": "2026-12-22-deep-dive.vtt",
+      "script": "2026-12-22-deep-dive.txt",
+      "guideSafe": true,
+      "mentions": [
+        "High Mountain Sports",
+        "Wisp Resort",
+        "Pine Lodge Steakhouse",
+        "El Canelo Mexican Restaurant",
+        "Friendsville Public House",
+        "Arrowhead Market",
+        "Brewery and the Beast Social House",
+        "Schoolhouse Earth",
+        "Lake&Lure Country Store",
+        "The Rowdy Rooster Bar & Grille",
+        "New Germany State Park",
+        "Ruth Enlow Library",
+        "Shorthorns Tavern & Grill",
+        "GC CARC"
+      ]
+    },
     {
       "id": "2026-12-22-skinny-dip",
       "slot": "skinny-dip",
@@ -76,37 +107,6 @@
         "Mt Top Convenience",
         "Pawn Run Bar + Kitchen",
         "Trout's House Seafood"
-      ]
-    },
-    {
-      "id": "2026-12-20-deep-dive",
-      "slot": "deep-dive",
-      "title": "Deep Dive \u2014 Sunday, December 20",
-      "summary": "Today's catches: weather, tonight's events, and deals.",
-      "publishedAt": "2026-12-20T16:38:00-05:00",
-      "expiresAt": "2026-12-21T16:30:00-05:00",
-      "durationSec": 75,
-      "webFile": "2026-12-20-deep-dive.mp4",
-      "guideFile": "2026-12-20-deep-dive-guide.mp4",
-      "poster": "2026-12-20-deep-dive.jpg",
-      "captions": "2026-12-20-deep-dive.vtt",
-      "script": "2026-12-20-deep-dive.txt",
-      "guideSafe": true,
-      "mentions": [
-        "Pine Lodge Steakhouse",
-        "Dutch's at Silver Tree",
-        "The Rowdy Rooster Bar & Grille",
-        "Friendsville Public House",
-        "Arrowhead Market",
-        "Rolling Racks BBQ",
-        "Caddyshack Bar & Grill",
-        "Deep Creek Pottery",
-        "Trout's House Seafood",
-        "Brewery and the Beast",
-        "New Germany State Park",
-        "The Green Room Lounge",
-        "Canaan Valley Resort",
-        "Garrett 8 Cinemas"
       ]
     }
   ]
