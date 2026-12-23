@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-23T09:07:02-05:00",
+  "updated": "2026-12-23T16:53:57-05:00",
   "reels": [
+    {
+      "id": "2026-12-23-deep-dive",
+      "slot": "deep-dive",
+      "title": "Deep Dive \u2014 Wednesday, December 23",
+      "summary": "Today's catches: weather, tonight's events, and deals.",
+      "publishedAt": "2026-12-23T16:51:00-05:00",
+      "expiresAt": "2026-12-24T16:30:00-05:00",
+      "durationSec": 83,
+      "webFile": "2026-12-23-deep-dive.mp4",
+      "guideFile": "2026-12-23-deep-dive-guide.mp4",
+      "poster": "2026-12-23-deep-dive.jpg",
+      "captions": "2026-12-23-deep-dive.vtt",
+      "script": "2026-12-23-deep-dive.txt",
+      "guideSafe": true,
+      "mentions": [
+        "Brewery and the Beast",
+        "High Ground Brewing",
+        "The Rowdy Rooster Bar & Grille",
+        "Wisp Resort",
+        "The Black Bear Tavern & Restaurant",
+        "MoonShadow Cafe",
+        "Pine Lodge Steakhouse",
+        "Deep Creek UNO",
+        "Ace's Run Restaurant & Pub",
+        "Friendsville Public House",
+        "Schoolhouse Earth",
+        "Lake&Lure Country Store",
+        "Bear Creek Traders"
+      ]
+    },
     {
       "id": "2026-12-23-skinny-dip",
       "slot": "skinny-dip",
@@ -83,36 +113,6 @@
         "The Rowdy Rooster Bar & Grille",
         "The Casselman Inn",
         "New Germany State Park"
-      ]
-    },
-    {
-      "id": "2026-12-21-deep-dive",
-      "slot": "deep-dive",
-      "title": "Deep Dive \u2014 Monday, December 21",
-      "summary": "Today's catches: weather, tonight's events, and deals.",
-      "publishedAt": "2026-12-21T16:37:00-05:00",
-      "expiresAt": "2026-12-22T16:30:00-05:00",
-      "durationSec": 72,
-      "webFile": "2026-12-21-deep-dive.mp4",
-      "guideFile": "2026-12-21-deep-dive-guide.mp4",
-      "poster": "2026-12-21-deep-dive.jpg",
-      "captions": "2026-12-21-deep-dive.vtt",
-      "script": "2026-12-21-deep-dive.txt",
-      "guideSafe": true,
-      "mentions": [
-        "Schoolhouse Earth",
-        "El Canelo Mexican Restaurant",
-        "The Black Bear Tavern & Restaurant",
-        "Brewery and the Beast",
-        "Pawn Run Bar + Kitchen",
-        "The Casselman Inn",
-        "Penn Alps Restaurant & Craft",
-        "Lake&Lure Country Store",
-        "The Highland Thrift Shop",
-        "High Mountain Sports",
-        "Stumptown Ales",
-        "Ruth Enlow Library",
-        "Garrett 8 Cinemas"
       ]
     }
   ]
