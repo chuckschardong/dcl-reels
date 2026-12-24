@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-24T09:08:01-05:00",
+  "updated": "2026-12-24T16:52:16-05:00",
   "reels": [
+    {
+      "id": "2026-12-24-deep-dive",
+      "slot": "deep-dive",
+      "title": "Deep Dive \u2014 Thursday, December 24",
+      "summary": "Today's catches: weather, tonight's events, and deals.",
+      "publishedAt": "2026-12-24T16:47:00-05:00",
+      "expiresAt": "2026-12-25T16:30:00-05:00",
+      "durationSec": 78,
+      "webFile": "2026-12-24-deep-dive.mp4",
+      "guideFile": "2026-12-24-deep-dive-guide.mp4",
+      "poster": "2026-12-24-deep-dive.jpg",
+      "captions": "2026-12-24-deep-dive.vtt",
+      "script": "2026-12-24-deep-dive.txt",
+      "guideSafe": true,
+      "mentions": [
+        "The Rowdy Rooster Bar & Grille",
+        "The Black Bear Tavern & Restaurant",
+        "Canaan Valley Resort",
+        "Pawn Run Bar + Kitchen",
+        "Arrowhead Market",
+        "Schoolhouse Earth",
+        "Lake&Lure Country Store",
+        "The Greene Turtle-Deep Creek"
+      ]
+    },
     {
       "id": "2026-12-24-skinny-dip",
       "slot": "skinny-dip",
@@ -81,37 +106,6 @@
         "MoonShadow Cafe",
         "Pine Lodge Steakhouse",
         "Ace's Run Restaurant & Pub"
-      ]
-    },
-    {
-      "id": "2026-12-22-deep-dive",
-      "slot": "deep-dive",
-      "title": "Deep Dive \u2014 Tuesday, December 22",
-      "summary": "Today's catches: weather, tonight's events, and deals.",
-      "publishedAt": "2026-12-22T16:40:00-05:00",
-      "expiresAt": "2026-12-23T16:30:00-05:00",
-      "durationSec": 83,
-      "webFile": "2026-12-22-deep-dive.mp4",
-      "guideFile": "2026-12-22-deep-dive-guide.mp4",
-      "poster": "2026-12-22-deep-dive.jpg",
-      "captions": "2026-12-22-deep-dive.vtt",
-      "script": "2026-12-22-deep-dive.txt",
-      "guideSafe": true,
-      "mentions": [
-        "High Mountain Sports",
-        "Wisp Resort",
-        "Pine Lodge Steakhouse",
-        "El Canelo Mexican Restaurant",
-        "Friendsville Public House",
-        "Arrowhead Market",
-        "Brewery and the Beast Social House",
-        "Schoolhouse Earth",
-        "Lake&Lure Country Store",
-        "The Rowdy Rooster Bar & Grille",
-        "New Germany State Park",
-        "Ruth Enlow Library",
-        "Shorthorns Tavern & Grill",
-        "GC CARC"
       ]
     }
   ]
