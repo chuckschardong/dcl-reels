@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-25T09:08:21-05:00",
+  "updated": "2026-12-25T16:47:33-05:00",
   "reels": [
+    {
+      "id": "2026-12-25-deep-dive",
+      "slot": "deep-dive",
+      "title": "Deep Dive \u2014 Friday, December 25",
+      "summary": "Today's catches: weather, tonight's events, and deals.",
+      "publishedAt": "2026-12-25T16:27:00-05:00",
+      "expiresAt": "2026-12-26T16:30:00-05:00",
+      "durationSec": 71,
+      "webFile": "2026-12-25-deep-dive.mp4",
+      "guideFile": "2026-12-25-deep-dive-guide.mp4",
+      "poster": "2026-12-25-deep-dive.jpg",
+      "captions": "2026-12-25-deep-dive.vtt",
+      "script": "2026-12-25-deep-dive.txt",
+      "guideSafe": true,
+      "mentions": [
+        "Arrowhead Market",
+        "Canaan Valley Resort",
+        "The Purple Fiddle",
+        "The Rowdy Rooster Bar & Grille"
+      ]
+    },
     {
       "id": "2026-12-25-skinny-dip",
       "slot": "skinny-dip",
@@ -68,36 +89,6 @@
         "El Canelo Mexican Restaurant",
         "Friendsville Public House",
         "3rd Street Diner"
-      ]
-    },
-    {
-      "id": "2026-12-23-deep-dive",
-      "slot": "deep-dive",
-      "title": "Deep Dive \u2014 Wednesday, December 23",
-      "summary": "Today's catches: weather, tonight's events, and deals.",
-      "publishedAt": "2026-12-23T16:51:00-05:00",
-      "expiresAt": "2026-12-24T16:30:00-05:00",
-      "durationSec": 83,
-      "webFile": "2026-12-23-deep-dive.mp4",
-      "guideFile": "2026-12-23-deep-dive-guide.mp4",
-      "poster": "2026-12-23-deep-dive.jpg",
-      "captions": "2026-12-23-deep-dive.vtt",
-      "script": "2026-12-23-deep-dive.txt",
-      "guideSafe": true,
-      "mentions": [
-        "Brewery and the Beast",
-        "High Ground Brewing",
-        "The Rowdy Rooster Bar & Grille",
-        "Wisp Resort",
-        "The Black Bear Tavern & Restaurant",
-        "MoonShadow Cafe",
-        "Pine Lodge Steakhouse",
-        "Deep Creek UNO",
-        "Ace's Run Restaurant & Pub",
-        "Friendsville Public House",
-        "Schoolhouse Earth",
-        "Lake&Lure Country Store",
-        "Bear Creek Traders"
       ]
     }
   ]
