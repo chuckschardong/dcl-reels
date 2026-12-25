@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-24T16:52:16-05:00",
+  "updated": "2026-12-25T09:08:21-05:00",
   "reels": [
+    {
+      "id": "2026-12-25-skinny-dip",
+      "slot": "skinny-dip",
+      "title": "Quick Skinny Dip \u2014 Friday, December 25",
+      "summary": "Today's catches: weather, tonight's events, and deals.",
+      "publishedAt": "2026-12-25T09:00:00-05:00",
+      "expiresAt": "2026-12-26T09:00:00-05:00",
+      "durationSec": 55,
+      "webFile": "2026-12-25-skinny-dip.mp4",
+      "guideFile": "2026-12-25-skinny-dip-guide.mp4",
+      "poster": "2026-12-25-skinny-dip.jpg",
+      "captions": "2026-12-25-skinny-dip.vtt",
+      "script": "2026-12-25-skinny-dip.txt",
+      "guideSafe": true,
+      "mentions": [
+        "Arrowhead Market",
+        "Canaan Valley Resort",
+        "The Purple Fiddle",
+        "The Rowdy Rooster Bar & Grille"
+      ]
+    },
     {
       "id": "2026-12-24-deep-dive",
       "slot": "deep-dive",
@@ -77,35 +98,6 @@
         "Schoolhouse Earth",
         "Lake&Lure Country Store",
         "Bear Creek Traders"
-      ]
-    },
-    {
-      "id": "2026-12-23-skinny-dip",
-      "slot": "skinny-dip",
-      "title": "Quick Skinny Dip \u2014 Wednesday, December 23",
-      "summary": "Today's catches: weather, tonight's events, and deals.",
-      "publishedAt": "2026-12-23T09:00:00-05:00",
-      "expiresAt": "2026-12-24T09:00:00-05:00",
-      "durationSec": 61,
-      "webFile": "2026-12-23-skinny-dip.mp4",
-      "guideFile": "2026-12-23-skinny-dip-guide.mp4",
-      "poster": "2026-12-23-skinny-dip.jpg",
-      "captions": "2026-12-23-skinny-dip.vtt",
-      "script": "2026-12-23-skinny-dip.txt",
-      "guideSafe": true,
-      "mentions": [
-        "Lake&Lure Country Store",
-        "219 Indoor Flea Market",
-        "Garrett County Historical Museum",
-        "Schoolhouse Earth",
-        "FireFly Market Deep Creek",
-        "The Rowdy Rooster Bar & Grille",
-        "Wisp Resort",
-        "The Black Bear Tavern & Restaurant",
-        "Deep Creek UNO",
-        "MoonShadow Cafe",
-        "Pine Lodge Steakhouse",
-        "Ace's Run Restaurant & Pub"
       ]
     }
   ]
