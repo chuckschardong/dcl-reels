@@ -1,0 +1,19 @@
+name: Check reels and refresh CDN
+on:
+  push:
+    branches: [main]
+    paths: ['reels/**']
+  workflow_dispatch:
+concurrency: { group: reels, cancel-in-progress: false }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Check latest.json and files
+        run: node scripts/check-reels.mjs
+      - name: Purge the CDN copy of latest.json
+        if: success()
+        run: curl -fsS https://purge.jsdelivr.net/gh/chuckschardong/dcl-reels@main/reels/latest.json
