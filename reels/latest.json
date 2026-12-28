@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-28T09:10:36-05:00",
+  "updated": "2026-12-28T16:53:52-05:00",
   "reels": [
+    {
+      "id": "2026-12-28-deep-dive",
+      "slot": "deep-dive",
+      "title": "Deep Dive \u2014 Monday, December 28",
+      "summary": "Today's catches: weather, tonight's events, and deals.",
+      "publishedAt": "2026-12-28T16:42:00-05:00",
+      "expiresAt": "2026-12-29T16:30:00-05:00",
+      "durationSec": 80,
+      "webFile": "2026-12-28-deep-dive.mp4",
+      "guideFile": "2026-12-28-deep-dive-guide.mp4",
+      "poster": "2026-12-28-deep-dive.jpg",
+      "captions": "2026-12-28-deep-dive.vtt",
+      "script": "2026-12-28-deep-dive.txt",
+      "guideSafe": true,
+      "mentions": [
+        "Trout's House Seafood",
+        "Wisp Resort",
+        "JTF Ice Rink",
+        "The Greene Turtle-Deep Creek",
+        "Last Chair Bar + Bistro",
+        "Honi Honi Bar",
+        "Dutch's at Silver Tree",
+        "Caddyshack Bar & Grill",
+        "Brewery and the Beast",
+        "The Black Bear Tavern & Restaurant",
+        "Arrowhead Market",
+        "Schoolhouse Earth"
+      ]
+    },
     {
       "id": "2026-12-28-skinny-dip",
       "slot": "skinny-dip",
@@ -77,35 +106,6 @@
         "Caddyshack Bar & Grill",
         "Dutch's at Silver Tree",
         "Brewery and the Beast"
-      ]
-    },
-    {
-      "id": "2026-12-26-deep-dive",
-      "slot": "deep-dive",
-      "title": "Deep Dive \u2014 Saturday, December 26",
-      "summary": "Today's catches: weather, tonight's events, and deals.",
-      "publishedAt": "2026-12-26T16:45:00-05:00",
-      "expiresAt": "2026-12-27T16:30:00-05:00",
-      "durationSec": 71,
-      "webFile": "2026-12-26-deep-dive.mp4",
-      "guideFile": "2026-12-26-deep-dive-guide.mp4",
-      "poster": "2026-12-26-deep-dive.jpg",
-      "captions": "2026-12-26-deep-dive.vtt",
-      "script": "2026-12-26-deep-dive.txt",
-      "guideSafe": true,
-      "mentions": [
-        "Wisp Resort",
-        "Canaan Valley Resort",
-        "The Greene Turtle-Deep Creek",
-        "MoonShadow Cafe",
-        "Honi Honi Bar",
-        "The Purple Fiddle",
-        "Caddyshack Bar & Grill",
-        "Brewery and the Beast",
-        "Screech Owl Brewing",
-        "Arrowhead Market",
-        "El Canelo Mexican Restaurant",
-        "Blackthorne Cellars"
       ]
     }
   ]
