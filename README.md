@@ -2,7 +2,7 @@
 
 The daily Deep Creek Lake reels, served free through jsDelivr to the website and to guest guides.
 
-- **Quick Skinny Dip:** daily at 9:00 AM
+- **Quick Skinny Dip:** daily at noon (from Jan 1, 2027)
 - **Deep Dive:** daily at 4:30 PM
 
 Full spec: the **Reel-Feed-Handoff** doc in the DCL-Tourism-Site Claude project. The short version is below.
@@ -39,7 +39,7 @@ Then update `reels/latest.json`: newest first, **2 reels per slot at most**, and
 }
 ```
 
-- `expiresAt` is when the next reel in the same series is due: 9:00 AM the next day for Skinny Dip, 4:30 PM the next day for Deep Dive.
+- `expiresAt` is when the next reel in the same series is due: noon the next day for Skinny Dip, 4:30 PM the next day for Deep Dive.
 - `guideSafe: false` keeps a reel off guest guides (website only).
 - `mentions` are business names spelled exactly as on the site.
 
