@@ -116,17 +116,17 @@ Deep Creek Lake Tourism
 
 — — —
 🎶 𝗟𝗜𝗩𝗘 𝗠𝗨𝗦𝗜𝗖
-🍷 2:00–5:00 PM — Jeff Grable — @blackthornecellars, Oakland
-🎸 7:00 PM — Nick Dastardly Trio — @moonshadowrestaurant, McHenry
-🔥 8:00 PM — 1985 — @honihonibar, Oakland
-Plus karaoke, bingo, and more on the card.
+🍷 2:00–5:00 PM — Jeff Grable — @blackthornecellars (Oakland, MD)
+🎸 7:00 PM — Nick Dastardly Trio — @moonshadowrestaurant (McHenry, MD)
+🔥 8:00 PM — 1985 — @honihonibar (Oakland, MD)
+Plus karaoke, bingo, trivia and more on the card. Event links: today's "Today at the Lake" post on our Facebook Page.
 
 — — —
 🍽️ 𝗦𝗣𝗘𝗖𝗜𝗔𝗟𝗦
-🌯 El Canelo Mexican Restaurant, Oakland — chimichanga $9.50 till 3:00 PM, fajitas $15.99 all day
-🍺 The Rowdy Rooster Bar & Grille, Oakland — Happy Hour till 2:00 PM
-🍕 Tomanetti's Pizzeria and Italian Eatery, Oakland — Hot Honey Chicken Pizza
-🍗 3rd Street Diner, Oakland — BBQ pulled pork sandwich lunch
+🌯 El Canelo Mexican Restaurant (Oakland, MD) — chimichanga $9.50 till 3:00 PM, fajitas $15.99 all day
+🍺 The Rowdy Rooster Bar & Grille (Oakland, MD) — Happy Hour till 2:00 PM
+🍕 Tomanetti's Pizzeria and Italian Eatery (Oakland, MD) — Hot Honey Chicken Pizza, from 4:00 PM
+🍗 3rd Street Diner (Oakland, MD) — BBQ pulled pork sandwich lunch
 
 Save this one — send it to your lake crew.
 Full details on the guide — link in bio.
@@ -149,5 +149,5 @@ Rowdy Rooster Happy Hour 11 AM-2 PM Jan 2 — specials log https://www.facebook.
 3rd Street Diner lasagna dinner 4-8 PM $16 Jan 2; BBQ pulled pork lunch — specials log https://www.facebook.com/3rdstreetdiner
 Black Bear Saturday prime rib (standing, no price stated) — specials log https://facebook.com/100063543944324/posts/pfbid0CzFbz2ar6DmmjvY1Yx7Dea4CKqE2Hbv2rErYDhiy1eMhhU8kG5SMxAJCYTvH54SUl/
 Tomanetti's Hot Honey Chicken Pizza Sat — specials log https://facebook.com/100063508003950/posts/pfbid0UzKcoEt2jUmCQrg5bJHQbyMeWdyTdSGgmFqeH5vKPyt2FcwgySAPPMR3MN6doxtCl/
-Ways card rows: events/specials logs Jan 2 (12 events, 4 specials), rebuilt 10:22 AM ET, fingerprint unchanged ec6a27e5c512; on-screen text = card rows exactly as cover (LIVE MUSIC 10, FOOD & DRINK + SPECIALS 4, COMMUNITY 1, OUTDOORS 1, footer/footnote as shown); voiceover: none; first comment: none (IG-only); event links in daily-breakdown txt.
+Ways card rows: rebuilt 11:18 AM ET per Claude FIX FIRST Jan 2 (OUTDOORS/Alpine Chargers removed; LIVE MUSIC 11 incl. Nick Savage + Jonathan Zinn named; FOOD & DRINK + SPECIALS 4; COMMUNITY 2 incl. Team Trivia; towns on every row); on-screen text = card rows exactly as cover; voiceover: none; first comment: none (IG-only); caption 3 events / 3 handles, event links in Facebook Today at the Lake post.
 QA: per-segment narration FB+IG, correlation FB 0.9749 IG 0.9763 guide 0.9759, voice RMS per segment, tails music-only; Best Catch rotation fresh, hook removed from deals; dedupe checked; all Garrett County; nothing over by noon in Skinny Dip; closing previews land here every day at noon.
