@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T23:14:04-05:00",
+  "updated": "2027-01-02T06:47:29-05:00",
   "reels": [
     {
       "id": "2027-01-01-deep-dive",
       "slot": "deep-dive",
       "title": "Deep Dive \u2014 Friday, January 1",
       "summary": "Today's catches: weather, tonight's events, and deals.",
-      "publishedAt": "2027-01-01T16:30:00-05:00",
+      "publishedAt": "2027-01-01T16:30:51-05:00",
       "expiresAt": "2027-01-02T16:30:00-05:00",
       "durationSec": 79,
       "webFile": "2027-01-01-deep-dive.mp4",
