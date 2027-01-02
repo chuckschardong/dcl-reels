@@ -44,13 +44,13 @@ INSTAGRAM CAPTION
 🎶 6:00 PM — Phil & You Sing Karaoke! — The Green Room Lounge (Oakland, MD)
 🎶 6:00–8:00 PM — Team Trivia — Screech Owl Brewing (Bruceton Mills, WV)
 🎶 6:00–9:00 PM — A.J. Shawley — The Greene Turtle (McHenry, MD)
-🎶 6:00–9:00 PM — Nick Savage — @blackbeardcl (McHenry, MD)
+🎶 6:00–9:00 PM — Nick Savage — Black Bear Tavern (McHenry, MD)
 🎶 6:15 PM — New Year's Bingo (games 7:00 PM) — Friendsville VFRD (Friendsville, MD)
 🎶 6:30–9:30 PM — The Pro's From Dover — 1812 Brewery (Cumberland, MD)
 🎶 7:00 PM — Nick Dastardly Trio — @moonshadowrestaurant (McHenry, MD)
 🎶 8:00–11:00 PM — 1985 — @honihonibar (Oakland, MD)
 🎶 8:30 PM — Magnolia Boulevard — @thepurplefiddle (Thomas, WV)
-🎶 10:00 PM — DJ Thoro — @blackbeardcl (McHenry, MD)
+🎶 10:00 PM — DJ Thoro — Black Bear Tavern (McHenry, MD)
 — — —
 🍽️ Weekly specials:
 • 3rd Street Diner (Oakland, MD) — Lunch from 11 AM: BBQ Pulled Pork Sandwich with coleslaw and sweet potato fries
@@ -154,6 +154,13 @@ CHECKS BEFORE SENDING
   8:00–11:00 PM, Tomanetti's "from 4 PM" added, 6 PM lines in list order.
   Bracket notes kept off card and captions. Everything fits on one card.
   No newer venue change known beyond the flags below.
+- Instagram handles (FIX FIRST #2): @thepurplefiddle,
+  @blackthornecellars, @moonshadowrestaurant and @honihonibar kept —
+  each venue's Instagram profile was opened and verified as theirs
+  (instagram-cli profile, Dec 11, 2026, in our verified-handles
+  registry). @blackbeardcl was only seen listed on the venue's Facebook
+  Page (Dec 24/28, 2026), profile not opened, so the Instagram caption
+  uses the name Black Bear Tavern instead.
 - Left off today per Claude's FIX FIRST: The Crooked Roots at Timberline
   Mountain, 7:00 PM, the HART for Animals online auction running through
   Jan 10, and Trailhead karaoke today in Confluence.
