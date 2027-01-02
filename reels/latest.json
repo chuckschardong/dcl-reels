@@ -1,6 +1,34 @@
 {
-  "updated": "2027-01-01T12:12:24-05:00",
+  "updated": "2027-01-01T23:11:49-05:00",
   "reels": [
+    {
+      "id": "2027-01-01-deep-dive",
+      "slot": "deep-dive",
+      "title": "Deep Dive \u2014 Friday, January 1",
+      "summary": "Today's catches: weather, tonight's events, and deals.",
+      "publishedAt": "2027-01-01T16:30:00-05:00",
+      "expiresAt": "2027-01-02T16:30:00-05:00",
+      "durationSec": 79,
+      "webFile": "2027-01-01-deep-dive.mp4",
+      "guideFile": "2027-01-01-deep-dive-guide.mp4",
+      "poster": "2027-01-01-deep-dive.jpg",
+      "captions": "2027-01-01-deep-dive.vtt",
+      "script": "2027-01-01-deep-dive.txt",
+      "guideSafe": true,
+      "mentions": [
+        "Trout's House Seafood",
+        "Wisp Resort",
+        "Last Chair Bar + Bistro",
+        "The Black Bear Tavern & Restaurant",
+        "Honi Honi Bar",
+        "Caddyshack Bar & Grill",
+        "Penn Alps Restaurant & Craft",
+        "Hen House",
+        "El Canelo Mexican Restaurant",
+        "The Rowdy Rooster Bar & Grille",
+        "Tomanetti's Pizzeria and Italian Eatery"
+      ]
+    },
     {
       "id": "2027-01-01-skinny-dip",
       "slot": "skinny-dip",
@@ -76,34 +104,6 @@
         "Friendsville Public House",
         "The Casselman Inn",
         "El Canelo Mexican Restaurant"
-      ]
-    },
-    {
-      "id": "2026-12-30-deep-dive",
-      "slot": "deep-dive",
-      "title": "Deep Dive \u2014 Wednesday, December 30",
-      "summary": "Today's catches: weather, tonight's events, and deals.",
-      "publishedAt": "2026-12-30T16:30:18-05:00",
-      "expiresAt": "2026-12-31T16:30:00-05:00",
-      "durationSec": 80,
-      "webFile": "2026-12-30-deep-dive.mp4",
-      "guideFile": "2026-12-30-deep-dive-guide.mp4",
-      "poster": "2026-12-30-deep-dive.jpg",
-      "captions": "2026-12-30-deep-dive.vtt",
-      "script": "2026-12-30-deep-dive.txt",
-      "guideSafe": true,
-      "mentions": [
-        "Wisp Resort",
-        "Last Chair Bar + Bistro",
-        "The Greene Turtle-Deep Creek",
-        "Honi Honi Bar",
-        "Ace's Run Restaurant & Pub",
-        "MoonShadow Cafe",
-        "The Black Bear Tavern & Restaurant",
-        "Penn Alps Restaurant & Craft",
-        "Sprinkles & Sourdough",
-        "Pine Lodge Steakhouse",
-        "Garrett 8 Cinemas"
       ]
     }
   ]
