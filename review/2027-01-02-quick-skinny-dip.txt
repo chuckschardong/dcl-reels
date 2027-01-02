@@ -134,7 +134,7 @@ Items are updated regularly — check back frequently for updates.
 Don't forget to LIKE, SHARE, and FOLLOW — weather, events, and deals previews land here every day at noon.
 Every share puts another neighbor on the lake!
 
-#DeepCreekLake #GarrettCounty #Maryland #VisitMaryland #deepcreeklaketourism
+#DeepCreekLake #GarrettCounty #Maryland #VisitMaryland #MDMountains #deepcreeklaketourism
 
 === SOURCED FACTS ===
 Weather: cloudy high 31, AM snow showers, tonight low 17, tomorrow high 39, sunset 5:05 PM — weather.com Oakland Jan 2 morning https://weather.com/us/md/city/oakland/hourbyhour
@@ -149,5 +149,5 @@ Rowdy Rooster Happy Hour 11 AM-2 PM Jan 2 — specials log https://www.facebook.
 3rd Street Diner lasagna dinner 4-8 PM $16 Jan 2; BBQ pulled pork lunch — specials log https://www.facebook.com/3rdstreetdiner
 Black Bear Saturday prime rib (standing, no price stated) — specials log https://facebook.com/100063543944324/posts/pfbid0CzFbz2ar6DmmjvY1Yx7Dea4CKqE2Hbv2rErYDhiy1eMhhU8kG5SMxAJCYTvH54SUl/
 Tomanetti's Hot Honey Chicken Pizza Sat — specials log https://facebook.com/100063508003950/posts/pfbid0UzKcoEt2jUmCQrg5bJHQbyMeWdyTdSGgmFqeH5vKPyt2FcwgySAPPMR3MN6doxtCl/
-Ways card rows: events/specials logs Jan 2 (12 events, 4 specials), updated 7:27 AM ET; event links in daily-breakdown txt.
+Ways card rows: events/specials logs Jan 2 (12 events, 4 specials), rebuilt 10:22 AM ET, fingerprint unchanged ec6a27e5c512; on-screen text = card rows exactly as cover (LIVE MUSIC 10, FOOD & DRINK + SPECIALS 4, COMMUNITY 1, OUTDOORS 1, footer/footnote as shown); voiceover: none; first comment: none (IG-only); event links in daily-breakdown txt.
 QA: per-segment narration FB+IG, correlation FB 0.9749 IG 0.9763 guide 0.9759, voice RMS per segment, tails music-only; Best Catch rotation fresh, hook removed from deals; dedupe checked; all Garrett County; nothing over by noon in Skinny Dip; closing previews land here every day at noon.
