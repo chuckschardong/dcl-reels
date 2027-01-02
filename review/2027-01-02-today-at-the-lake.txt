@@ -9,7 +9,6 @@ FACEBOOK CAPTION
 ================================================================
 ☀️ TODAY AT THE LAKE — Saturday, January 2, 2027
 — — —
-🎶 8:30–10:00 AM — Mountain Tours with General Manager Ron Hawkes — Wisp Resort (McHenry, MD)
 🎶 9:30 AM–12:00 PM — Alpine Chargers Ski Program, ages 8–14 — Canaan Valley Resort (Davis, WV)
 🎶 1:00 PM — June Star — The Purple Fiddle (Thomas, WV)
 🎶 2:00–5:00 PM — Jeff Grable — Blackthorne Cellars (Oakland, MD)
@@ -38,7 +37,6 @@ INSTAGRAM CAPTION
 ================================================================
 ☀️ TODAY AT THE LAKE — Saturday, January 2, 2027
 — — —
-🎶 8:30–10:00 AM — Mountain Tours with General Manager Ron Hawkes — Wisp Resort (McHenry, MD)
 🎶 9:30 AM–12:00 PM — Alpine Chargers Ski Program, ages 8–14 — Canaan Valley Resort (Davis, WV)
 🎶 1:00 PM — June Star — @thepurplefiddle (Thomas, WV)
 🎶 2:00–5:00 PM — Jeff Grable — @blackthornecellars (Oakland, MD)
@@ -68,7 +66,6 @@ EVERY LINE ON THE CARD
 Today at the Lake
 Saturday, January 2, 2027 — Deep Creek Lake & Garrett County
 TODAY'S EVENTS
-• 8:30–10:00 AM — Mountain Tours with General Manager Ron Hawkes — Wisp Resort (McHenry, MD)
 • 9:30 AM–12:00 PM — Alpine Chargers Ski Program, ages 8–14 — Canaan Valley Resort (Davis, WV)
 • 1:00 PM — June Star — The Purple Fiddle (Thomas, WV)
 • 2:00–5:00 PM — Jeff Grable — Blackthorne Cellars (Oakland, MD)
@@ -92,8 +89,6 @@ Today's events and deals, every morning at 8
 ================================================================
 EACH FACT WITH ITS SOURCE LINK
 ================================================================
-8:30–10:00 AM Mountain Tours with General Manager Ron Hawkes, Wisp Resort (McHenry, MD)
-  (per Claude's checked Jan 2 list; no source link in our log data — not invented)
 9:30 AM–12:00 PM Alpine Chargers Ski Program, ages 8–14, Canaan Valley Resort (Davis, WV)
   https://www.facebook.com/canaanvalleyresort/posts/pfbid0uC6yakCykwXjvjDbM21pyjiY1RQjW9aLj52NTaNi6YTsf59iF4iMpic81DAB64wRl
 1:00 PM June Star, The Purple Fiddle (Thomas, WV)
@@ -151,13 +146,14 @@ CHECKS BEFORE SENDING
 - Left off "Dinner specials at 3 PM" — Tonight at the Lake starts Monday.
   Card closing and caption closing now read "today's events and deals,
   every morning at 8".
-- Revised per Claude's checked Jan 2 list (7:21 AM): Mountain Tours added,
-  Alpine Chargers shown 9:30 AM–12:00 PM ages 8–14, 1985 shown
+- Revised per Claude's checked Jan 2 list (7:21 AM), then FIX FIRST
+  (7:25 AM): Mountain Tours line removed from card and both captions
+  (free reservation, 8 advanced skiers, meets 8:20 AM — not usable for
+  8:00 AM post readers); list starts with Alpine Chargers. Alpine
+  Chargers shown 9:30 AM–12:00 PM ages 8–14, 1985 shown
   8:00–11:00 PM, Tomanetti's "from 4 PM" added, 6 PM lines in list order.
   Bracket notes kept off card and captions. Everything fits on one card.
   No newer venue change known beyond the flags below.
-- Not on the card, for the reviewer's call: The Crooked Roots at
-  Timberline Mountain, 7:00 PM (in the approved weekend guide, not in the
-  events log; Timberline is normally out of the log), the HART for
-  Animals online auction running through Jan 10, and Trailhead karaoke
-  today in Confluence (time not stated, not yet logged).
+- Left off today per Claude's FIX FIRST: The Crooked Roots at Timberline
+  Mountain, 7:00 PM, the HART for Animals online auction running through
+  Jan 10, and Trailhead karaoke today in Confluence.
