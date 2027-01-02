@@ -1,5 +1,7 @@
 [REVIEW] 2027-01-02 Quick Skinny Dip (noon FB+IG) + Ways to enjoy today (12:30 PM IG)
 Drafts for Claude APPROVED gate. Nothing scheduled/published yet.
+FIX FIRST applied Jan 2 11:28 AM ET: Events slide MoonShadow (no Cafe) both videos; IG hook "Cloudy, high 31°. Live music from 2 PM."; IG seg5 = FB seg5 naming deals; captions per Claude lines, FB Event-links line added, IG omits it, @blackthornecellars/@moonshadowrestaurant/@honihonibar in place on IG, FB tags Blackthorne/MoonShadow/Honi own Pages in place at scheduling. Confirmed: live Today at the Lake post carries 14 event links. Deep Dive will leave El Canelo chimichanga out.
+STUCK ITEM: IG seg1 re-record ("...live music from two...") — voice service synthesis failing upstream since 11:20 AM, retried 6x. IG mp4 in review/ has fixed slide+seg5 but OLD seg1 audio ("music all day"); do not APPROVE IG until seg1 re-recorded/re-uploaded. FB mp4 fully corrected.
 Files in review/: 2027-01-02-quick-skinny-dip-fb.mp4, 2027-01-02-quick-skinny-dip-ig.mp4 (Variant B), 2027-01-02-quick-skinny-dip-cover.jpg, 2027-01-02-ways-to-enjoy-today.mp4, 2027-01-02-ways-to-enjoy-today-cover.jpg, this txt.
 AI label: Aria voiceover; label toggle set at scheduling if offered, else Edit-at-publish just after noon, verified FB+IG.
 Venue Page tags at scheduling (no typed web addresses in captions); IG verified @mentions only.
@@ -25,15 +27,16 @@ Cloudy today, high 31°, morning snow showers ending. Tonight partly cloudy, low
 — — —
 🎶 𝗧𝗢𝗗𝗔𝗬 & 𝗧𝗢𝗡𝗜𝗚𝗛𝗧
 🍷 2:00–5:00 PM — Jeff Grable — Blackthorne Cellars, Oakland
-🎸 7:00 PM — Nick Dastardly Trio — MoonShadow Cafe, McHenry
+🎸 7:00 PM — Nick Dastardly Trio — MoonShadow, McHenry
 🔥 8:00 PM — 1985 — Honi Honi Bar, Oakland
+Event links: see this morning's 'Today at the Lake' post on our Page.
 
 — — —
 🍽️ 𝗚𝗢𝗢𝗗 𝗘𝗔𝗧𝗜𝗡'
 🍺 Till 2:00 PM — Happy Hour — The Rowdy Rooster Bar & Grille, Oakland
 🍝 4:00–8:00 PM — Homemade lasagna dinner, $16 — 3rd Street Diner, Oakland
 🥩 Saturday prime rib — The Black Bear Tavern & Restaurant, McHenry
-🍕 Hot Honey Chicken Pizza — Tomanetti's Pizzeria and Italian Eatery, Oakland
+🍕 From 4:00 PM — Hot Honey Chicken Pizza — Tomanetti's Pizzeria and Italian Eatery, Oakland
 
 The Deep Dive lands today at 4:30 PM — every event, every deal, and the lake level.
 Full details on the guide — link in the first comment.
@@ -65,13 +68,14 @@ Cloudy today, high 31°, morning snow showers ending. Tonight partly cloudy, low
 🍷 2:00–5:00 PM — Jeff Grable — @blackthornecellars, Oakland
 🎸 7:00 PM — Nick Dastardly Trio — @moonshadowrestaurant, McHenry
 🔥 8:00 PM — 1985 — @honihonibar, Oakland
+Event links: see this morning's 'Today at the Lake' post on our Page.
 
 — — —
 🍽️ 𝗚𝗢𝗢𝗗 𝗘𝗔𝗧𝗜𝗡'
 🍺 Till 2:00 PM — Happy Hour — The Rowdy Rooster Bar & Grille, Oakland
 🍝 4:00–8:00 PM — Homemade lasagna dinner, $16 — 3rd Street Diner, Oakland
 🥩 Saturday prime rib — The Black Bear Tavern & Restaurant, McHenry
-🍕 Hot Honey Chicken Pizza — Tomanetti's Pizzeria and Italian Eatery, Oakland
+🍕 From 4:00 PM — Hot Honey Chicken Pizza — Tomanetti's Pizzeria and Italian Eatery, Oakland
 
 The Deep Dive lands today at 4:30 PM — every event, every deal, and the lake level.
 Full details on the guide — link in bio.
@@ -84,14 +88,14 @@ Every share puts another neighbor on the lake!
 Slide 1 ['$9.50', 'CHIMICHANGA']: El Canelo Mexican Restaurant — Oakland. | Lunch till 3 PM today.
 Slide 2 ['WEATHER']: Cloudy today, high 31°. | Tonight partly cloudy, low 17°. | Tomorrow high 39°. Sunset 5:05 PM.
 Slide 3 ['ACTIVITIES']: Wisp Resort — McHenry, slopes till 9 PM. | Bear Creek Traders — McHenry, till 8 PM. | Polska Polish Pottery — Oakland, till 7 PM.
-Slide 4 ['EVENTS']: Jeff Grable 2 PM — Blackthorne Cellars. | Nick Dastardly Trio 7 PM — MoonShadow Cafe. | 1985 at 8 PM — Honi Honi Bar.
+Slide 4 ['EVENTS']: Jeff Grable 2 PM — Blackthorne Cellars. | Nick Dastardly Trio 7 PM — MoonShadow. | 1985 at 8 PM — Honi Honi Bar.
 Slide 5 ["GOOD EATIN'"]: The Rowdy Rooster Bar & Grille — Happy Hour till 2 PM. | 3rd Street Diner — lasagna dinner $16. | The Black Bear Tavern & Restaurant — prime rib. | Tomanetti's Pizzeria and Italian Eatery — Hot Honey Chicken Pizza.
 Slide 6 ['LIKE, SHARE', '& FOLLOW']: The Deep Dive lands today at 4:30. | deepcreeklake-tourism.netlify.app
-IG Variant B hook: ['SATURDAY', 'AT THE LAKE'] | Cloudy, high 31°. Music all day lake-wide. | $9.50 chimichanga at El Canelo Mexican Restaurant, till 3 PM.
+IG Variant B hook: ['SATURDAY', 'AT THE LAKE'] | Cloudy, high 31°. Live music from 2 PM. | $9.50 chimichanga at El Canelo Mexican Restaurant, till 3 PM.
 
 === VOICE SCRIPT ===
 Quick Skinny Dip — voiceover scripts (Jan 2, 2027, noon slot)
-Voice: Aria (avocado_v2:MAI_01). FB+IG per-segment narration at slide_start+0.3; IG Variant B. Guide = FB narration without closing CTA. Correlation: FB 0.9749, IG 0.9763, guide 0.9759. FB 59.8s, IG 44.3s, guide 53.1s.
+Voice: Aria (avocado_v2:MAI_01). FB+IG per-segment narration at slide_start+0.3; IG Variant B. Guide = FB narration without closing CTA. Correlation: FB 0.9749, IG 0.9759, guide 0.9759. FB 59.8s, IG 48.8s, guide 53.1s.
 
 FB seg1 (slide 0.00s): Today's best catch is a nine-dollar-fifty beef or chicken chimichanga at El Canelo Mexican Restaurant in Oakland, lunch till three.
 FB seg2 (slide 8.94s): Now the weather: cloudy today, high thirty-one, morning snow showers ending. Tonight partly cloudy, low seventeen. Sunset at five-oh-five.
@@ -99,13 +103,12 @@ FB seg3 (slide 20.00s): For activities: slopes till nine at Wisp Resort in McHen
 FB seg4 (slide 30.86s): Today and tonight: Jeff Grable at Blackthorne Cellars, the Nick Dastardly Trio at MoonShadow, and nineteen eighty-five at Honi Honi Bar.
 FB seg5 (slide 40.56s): Now dining specials: Happy Hour at The Rowdy Rooster Bar and Grille, lasagna at 3rd Street Diner, prime rib at The Black Bear Tavern and Restaurant, and Hot Honey Chicken Pizza at Tomanetti's Pizzeria and Italian Eatery.
 FB seg6 (slide 53.10s): Our Deep Dive lands at four-thirty today. Like, share, and follow!
-IG seg1 (slide 0.00s): Saturday at the lake: cloudy and cold, music all day, and a nine-fifty chimichanga at El Canelo Mexican Restaurant till three!
+IG seg1 (slide 0.00s): Saturday at the lake: cloudy and cold, live music from two, and a nine-fifty chimichanga at El Canelo Mexican Restaurant till three!
 IG seg2 (slide 8.48s): Now the weather: cloudy, high thirty-one, tonight low seventeen.
 IG seg3 (slide 13.72s): For activities: Wisp Resort slopes in McHenry, Bear Creek Traders, and Polska Polish Pottery in Oakland.
 IG seg4 (slide 21.32s): Today and tonight: Jeff Grable at Blackthorne Cellars, Nick Dastardly Trio at MoonShadow, and nineteen eighty-five at Honi Honi Bar.
-IG seg5 (slide 31.28s): Now dining: The Rowdy Rooster Bar and Grille, 3rd Street Diner, The Black Bear Tavern and Restaurant, and Tomanetti's Pizzeria and Italian Eatery.
-IG seg6 (slide 39.00s): Deep Dive at four-thirty today. Like, share, and follow!
-
+IG seg5 (slide 31.28s): Now dining specials: Happy Hour at The Rowdy Rooster Bar and Grille, lasagna at 3rd Street Diner, prime rib at The Black Bear Tavern and Restaurant, and Hot Honey Chicken Pizza at Tomanetti's Pizzeria and Italian Eatery.
+IG seg6 (slide 43.52s): Deep Dive at four-thirty today. Like, share, and follow!
 
 === FIRST COMMENT (FB, just after noon) ===
 Full details on the guide: https://deepcreeklake-tourism.netlify.app
@@ -143,7 +146,7 @@ Wisp slopes till 9 PM Jan 2 — venue post Dec 27 via specials log https://faceb
 Bear Creek Traders McHenry Sat till 8 PM — site listing svc-012 (listings.json)
 Polska Polish Pottery Oakland till 7 PM Jan 2 — specials log https://www.facebook.com/permalink.php?story_fbid=pfbid0Xp2Tt6fnztqBHNAJLkMcxK39QpU5p1wkgyQXFBA8zNKeQgNy7oiCddsLY6k6CFcdl&id=61557390930970
 Jeff Grable 2-5 PM Blackthorne Cellars — events log, source https://facebook.com/61574834211139/posts/pfbid02ffDSZ1Lt3tnDBgqmPsajLw647t29gyGYqbNyh6Q3qnMWv8qX5s6ovUJM3jvEWUipl/ formal https://www.facebook.com/events/3502515919936838
-Nick Dastardly Trio 7 PM MoonShadow Cafe McHenry — events log formal https://www.facebook.com/events/957006460736835/
+Nick Dastardly Trio 7 PM MoonShadow McHenry — events log formal https://www.facebook.com/events/957006460736835/
 1985 8 PM Honi Honi Bar Oakland — events log (venue link not yet verified in log; no source URL recorded)
 Rowdy Rooster Happy Hour 11 AM-2 PM Jan 2 — specials log https://www.facebook.com/permalink.php?story_fbid=pfbid036nxBfTBhmLPD3sx1Tc38tssYg9qfBadBYgNXV9a98f15VQtgLGYJarDgnveHmWtal&id=61574083756889
 3rd Street Diner lasagna dinner 4-8 PM $16 Jan 2; BBQ pulled pork lunch — specials log https://www.facebook.com/3rdstreetdiner
